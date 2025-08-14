@@ -1,0 +1,11 @@
+.catalog h2 {
+  color: darkcyan;
+}
+
+.catalog p {
+  font-weight: bold;
+}
+
+.catalog .list {
+  display: flex;
+}

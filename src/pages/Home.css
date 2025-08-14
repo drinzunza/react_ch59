@@ -1,0 +1,26 @@
+.home {
+  background-color: #eff0f1;
+  padding: 20px;
+  position: relative;
+}
+
+.home h1 {
+  color: darkcyan;
+  position: absolute;
+  top: 250px;
+  left: 450px;
+}
+
+.home .main-img {
+  width: 100%;
+}
+
+.home .screen {
+  width: 500px;
+}
+
+.home .section-2 {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
