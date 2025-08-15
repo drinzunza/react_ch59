@@ -23,6 +23,10 @@ function Header() {
             <li className="menu-item">
               <Link to="/about">About</Link>
             </li>
+
+            <li className="menu-item">
+              <Link to="/contact">Contact us</Link>
+            </li>
           </ul>
 
           {/* <div className="search-bar">
