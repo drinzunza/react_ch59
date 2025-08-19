@@ -6,6 +6,7 @@ import Cart from './pages/Cart';
 import Catalog from './pages/Catalog';
 import Contact from './pages/Contact';
 import Home from './pages/Home';
+import Admin from './pages/Admin';
 
 import 'bootstrap/dist/css/bootstrap.min.css';
 
@@ -23,6 +24,7 @@ function App() {
         <Route path="/about" element={<About />}></Route>
         <Route path="/cart" element={<Cart />}></Route>
         <Route path="/contact" element={<Contact />}></Route>
+        <Route path="/admin" element={<Admin />}></Route>
       </Routes>
 
       <Footer />

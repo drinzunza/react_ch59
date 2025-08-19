@@ -1,0 +1,27 @@
+.admin { 
+    padding-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.admin .parent {
+    display: flex;
+}
+
+.admin .parent section { 
+    flex: 1;
+}
+
+.discounts {
+    border: 1px solid #dadada;
+    border-radius: 4px;
+    padding: 10px;
+    max-width:400px;
+}
+
+.discounts .form-field label {
+    display: block;
+}
+
+button{
+    margin-top: 10px !important;
+}
